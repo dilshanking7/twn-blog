@@ -1,5 +1,5 @@
 {
-  "next_index": 14,
+  "next_index": 15,
   "language_cycle": [
     "en",
     "en",
@@ -8,7 +8,7 @@
     "en",
     "hinglish"
   ],
-  "language_pos": 14,
+  "language_pos": 15,
   "posted": [
     {
       "date": "2026-11-20",
@@ -120,6 +120,14 @@
       "language": "en",
       "title": "Free tools se startup kaise boot kare",
       "file": "posts/2026-11-28-free-tools-se-startup-kaise-boot-kare.md",
+      "provider": "gemini"
+    },
+    {
+      "date": "2026-11-29",
+      "topic_index": 14,
+      "language": "hi",
+      "title": "Job khojne ke best platforms (free)",
+      "file": "posts/2026-11-29-job-khojne-ke-best-platforms-free.md",
       "provider": "gemini"
     }
   ]
