@@ -1,5 +1,5 @@
 {
-  "next_index": 16,
+  "next_index": 17,
   "language_cycle": [
     "en",
     "en",
@@ -8,7 +8,7 @@
     "en",
     "hinglish"
   ],
-  "language_pos": 16,
+  "language_pos": 17,
   "posted": [
     {
       "date": "2026-11-20",
@@ -137,6 +137,14 @@
       "title": "Fresher ke liye kaunsi skills chahiye",
       "file": "posts/2026-11-30-fresher-ke-liye-kaunsi-skills-chahiye.md",
       "provider": "gemini"
+    },
+    {
+      "date": "2026-12-02",
+      "topic_index": 16,
+      "language": "en",
+      "title": "Part-time / freelance kaise shuru kare",
+      "file": "posts/2026-12-02-part-time-freelance-kaise-shuru-kare.md",
+      "provider": "pollinations"
     }
   ]
 }
