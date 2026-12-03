@@ -1,5 +1,5 @@
 {
-  "next_index": 17,
+  "next_index": 18,
   "language_cycle": [
     "en",
     "en",
@@ -8,7 +8,7 @@
     "en",
     "hinglish"
   ],
-  "language_pos": 17,
+  "language_pos": 18,
   "posted": [
     {
       "date": "2026-11-20",
@@ -144,6 +144,14 @@
       "language": "en",
       "title": "Part-time / freelance kaise shuru kare",
       "file": "posts/2026-12-02-part-time-freelance-kaise-shuru-kare.md",
+      "provider": "pollinations"
+    },
+    {
+      "date": "2026-12-03",
+      "topic_index": 17,
+      "language": "hinglish",
+      "title": "Resume kaise banaye jo kaam kare",
+      "file": "posts/2026-12-03-resume-kaise-banaye-jo-kaam-kare.md",
       "provider": "pollinations"
     }
   ]
