@@ -1,5 +1,5 @@
 {
-  "next_index": 19,
+  "next_index": 20,
   "language_cycle": [
     "en",
     "en",
@@ -8,7 +8,7 @@
     "en",
     "hinglish"
   ],
-  "language_pos": 19,
+  "language_pos": 20,
   "posted": [
     {
       "date": "2026-11-20",
@@ -161,6 +161,14 @@
       "title": "Padhai kaise shuru kare — naye cheez seekhne ke liye",
       "file": "posts/2026-12-04-padhai-kaise-shuru-kare-naye-cheez-seekhne-ke-liye.md",
       "provider": "pollinations"
+    },
+    {
+      "date": "2026-12-05",
+      "topic_index": 19,
+      "language": "en",
+      "title": "Naye skill seekhne ka sahi tareeka",
+      "file": "posts/2026-12-05-naye-skill-seekhne-ka-sahi-tareeka.md",
+      "provider": "gemini"
     }
   ]
 }
