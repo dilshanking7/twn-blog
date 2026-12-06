@@ -1,5 +1,5 @@
 {
-  "next_index": 20,
+  "next_index": 21,
   "language_cycle": [
     "en",
     "en",
@@ -8,7 +8,7 @@
     "en",
     "hinglish"
   ],
-  "language_pos": 20,
+  "language_pos": 21,
   "posted": [
     {
       "date": "2026-11-20",
@@ -168,6 +168,14 @@
       "language": "en",
       "title": "Naye skill seekhne ka sahi tareeka",
       "file": "posts/2026-12-05-naye-skill-seekhne-ka-sahi-tareeka.md",
+      "provider": "gemini"
+    },
+    {
+      "date": "2026-12-06",
+      "topic_index": 20,
+      "language": "hi",
+      "title": "Free courses jo sach me free hain",
+      "file": "posts/2026-12-06-free-courses-jo-sach-me-free-hain.md",
       "provider": "gemini"
     }
   ]
