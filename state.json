@@ -1,5 +1,5 @@
 {
-  "next_index": 21,
+  "next_index": 22,
   "language_cycle": [
     "en",
     "en",
@@ -8,7 +8,7 @@
     "en",
     "hinglish"
   ],
-  "language_pos": 21,
+  "language_pos": 22,
   "posted": [
     {
       "date": "2026-11-20",
@@ -176,6 +176,14 @@
       "language": "hi",
       "title": "Free courses jo sach me free hain",
       "file": "posts/2026-12-06-free-courses-jo-sach-me-free-hain.md",
+      "provider": "gemini"
+    },
+    {
+      "date": "2026-12-07",
+      "topic_index": 21,
+      "language": "en",
+      "title": "Class 10 student ke liye career options",
+      "file": "posts/2026-12-07-class-10-student-ke-liye-career-options.md",
       "provider": "gemini"
     }
   ]
