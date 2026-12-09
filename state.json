@@ -1,5 +1,5 @@
 {
-  "next_index": 23,
+  "next_index": 24,
   "language_cycle": [
     "en",
     "en",
@@ -8,7 +8,7 @@
     "en",
     "hinglish"
   ],
-  "language_pos": 23,
+  "language_pos": 24,
   "posted": [
     {
       "date": "2026-11-20",
@@ -192,6 +192,14 @@
       "language": "en",
       "title": "Kisi bhi cheez ko kaise start kare (framework)",
       "file": "posts/2026-12-08-kisi-bhi-cheez-ko-kaise-start-kare-framework.md",
+      "provider": "gemini"
+    },
+    {
+      "date": "2026-12-09",
+      "topic_index": 23,
+      "language": "hinglish",
+      "title": "Laptop pe free me kaam kaise kare",
+      "file": "posts/2026-12-09-laptop-pe-free-me-kaam-kaise-kare.md",
       "provider": "gemini"
     }
   ]
