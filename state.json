@@ -1,5 +1,5 @@
 {
-  "next_index": 24,
+  "next_index": 25,
   "language_cycle": [
     "en",
     "en",
@@ -8,7 +8,7 @@
     "en",
     "hinglish"
   ],
-  "language_pos": 24,
+  "language_pos": 25,
   "posted": [
     {
       "date": "2026-11-20",
@@ -200,6 +200,14 @@
       "language": "hinglish",
       "title": "Laptop pe free me kaam kaise kare",
       "file": "posts/2026-12-09-laptop-pe-free-me-kaam-kaise-kare.md",
+      "provider": "gemini"
+    },
+    {
+      "date": "2026-12-10",
+      "topic_index": 24,
+      "language": "en",
+      "title": "Apna pehla project kaise banaye",
+      "file": "posts/2026-12-10-apna-pehla-project-kaise-banaye.md",
       "provider": "gemini"
     }
   ]
