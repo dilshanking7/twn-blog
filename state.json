@@ -1,5 +1,5 @@
 {
-  "next_index": 1,
+  "next_index": 2,
   "language_cycle": [
     "en",
     "en",
@@ -8,7 +8,7 @@
     "en",
     "hinglish"
   ],
-  "language_pos": 26,
+  "language_pos": 27,
   "posted": [
     {
       "date": "2026-11-20",
@@ -216,6 +216,14 @@
       "language": "en",
       "title": "Free AI tools jo abhi sabse zyada use ho rahe hain (2026)",
       "file": "posts/2026-12-12-free-ai-tools-jo-abhi-sabse-zyada-use-ho-rahe-hain.md",
+      "provider": "gemini"
+    },
+    {
+      "date": "2026-12-12",
+      "topic_index": 1,
+      "language": "hi",
+      "title": "Is hafte AI me kya launch hua — poore launches ki list",
+      "file": "posts/2026-12-12-is-hafte-ai-me-kya-launch-hua-poore-launches-ki-li.md",
       "provider": "gemini"
     }
   ]
