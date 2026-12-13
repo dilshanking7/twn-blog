@@ -1,5 +1,5 @@
 {
-  "next_index": 2,
+  "next_index": 3,
   "language_cycle": [
     "en",
     "en",
@@ -8,7 +8,7 @@
     "en",
     "hinglish"
   ],
-  "language_pos": 27,
+  "language_pos": 28,
   "posted": [
     {
       "date": "2026-11-20",
@@ -224,6 +224,14 @@
       "language": "hi",
       "title": "Is hafte AI me kya launch hua — poore launches ki list",
       "file": "posts/2026-12-12-is-hafte-ai-me-kya-launch-hua-poore-launches-ki-li.md",
+      "provider": "gemini"
+    },
+    {
+      "date": "2026-12-13",
+      "topic_index": 2,
+      "language": "en",
+      "title": "ChatGPT / Gemini / Claude — kaunsa kab use kare",
+      "file": "posts/2026-12-13-chatgpt-gemini-claude-kaunsa-kab-use-kare.md",
       "provider": "gemini"
     }
   ]
