@@ -1,5 +1,5 @@
 {
-  "next_index": 3,
+  "next_index": 4,
   "language_cycle": [
     "en",
     "en",
@@ -8,7 +8,7 @@
     "en",
     "hinglish"
   ],
-  "language_pos": 28,
+  "language_pos": 29,
   "posted": [
     {
       "date": "2026-11-20",
@@ -232,6 +232,14 @@
       "language": "en",
       "title": "ChatGPT / Gemini / Claude — kaunsa kab use kare",
       "file": "posts/2026-12-13-chatgpt-gemini-claude-kaunsa-kab-use-kare.md",
+      "provider": "gemini"
+    },
+    {
+      "date": "2026-12-14",
+      "topic_index": 3,
+      "language": "en",
+      "title": "AI ke naye version aur kya badla hai",
+      "file": "posts/2026-12-14-ai-ke-naye-version-aur-kya-badla-hai.md",
       "provider": "gemini"
     }
   ]
