@@ -1,5 +1,5 @@
 {
-  "next_index": 4,
+  "next_index": 5,
   "language_cycle": [
     "en",
     "en",
@@ -8,7 +8,7 @@
     "en",
     "hinglish"
   ],
-  "language_pos": 29,
+  "language_pos": 30,
   "posted": [
     {
       "date": "2026-11-20",
@@ -240,6 +240,14 @@
       "language": "en",
       "title": "AI ke naye version aur kya badla hai",
       "file": "posts/2026-12-14-ai-ke-naye-version-aur-kya-badla-hai.md",
+      "provider": "gemini"
+    },
+    {
+      "date": "2026-12-16",
+      "topic_index": 4,
+      "language": "hinglish",
+      "title": "AI se paisa kamane ke real tarike (free tools se)",
+      "file": "posts/2026-12-16-ai-se-paisa-kamane-ke-real-tarike-free-tools-se.md",
       "provider": "gemini"
     }
   ]
