@@ -1,5 +1,5 @@
 {
-  "next_index": 12,
+  "next_index": 13,
   "language_cycle": [
     "en",
     "en",
@@ -8,7 +8,7 @@
     "en",
     "hinglish"
   ],
-  "language_pos": 37,
+  "language_pos": 38,
   "posted": [
     {
       "date": "2026-11-20",
@@ -305,6 +305,14 @@
       "title": "Startup kaise start kare — step by step",
       "file": "posts/2026-12-25-startup-kaise-start-kare-step-by-step.md",
       "provider": "gemini"
+    },
+    {
+      "date": "2026-12-26",
+      "topic_index": 12,
+      "language": "en",
+      "title": "Student ke liye startup ideas",
+      "file": "posts/2026-12-26-student-ke-liye-startup-ideas.md",
+      "provider": "pollinations"
     }
   ]
 }
