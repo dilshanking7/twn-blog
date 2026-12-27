@@ -1,5 +1,5 @@
 {
-  "next_index": 13,
+  "next_index": 14,
   "language_cycle": [
     "en",
     "en",
@@ -8,7 +8,7 @@
     "en",
     "hinglish"
   ],
-  "language_pos": 38,
+  "language_pos": 39,
   "posted": [
     {
       "date": "2026-11-20",
@@ -313,6 +313,14 @@
       "title": "Student ke liye startup ideas",
       "file": "posts/2026-12-26-student-ke-liye-startup-ideas.md",
       "provider": "pollinations"
+    },
+    {
+      "date": "2026-12-27",
+      "topic_index": 13,
+      "language": "hi",
+      "title": "Free tools se startup kaise boot kare",
+      "file": "posts/2026-12-27-free-tools-se-startup-kaise-boot-kare.md",
+      "provider": "gemini"
     }
   ]
 }
