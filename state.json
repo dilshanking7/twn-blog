@@ -1,5 +1,5 @@
 {
-  "next_index": 18,
+  "next_index": 19,
   "language_cycle": [
     "en",
     "en",
@@ -8,7 +8,7 @@
     "en",
     "hinglish"
   ],
-  "language_pos": 43,
+  "language_pos": 44,
   "posted": [
     {
       "date": "2026-11-20",
@@ -352,6 +352,14 @@
       "language": "en",
       "title": "Resume kaise banaye jo kaam kare",
       "file": "posts/2026-12-31-resume-kaise-banaye-jo-kaam-kare.md",
+      "provider": "gemini"
+    },
+    {
+      "date": "2027-01-01",
+      "topic_index": 18,
+      "language": "en",
+      "title": "Padhai kaise shuru kare — naye cheez seekhne ke liye",
+      "file": "posts/2027-01-01-padhai-kaise-shuru-kare-naye-cheez-seekhne-ke-liye.md",
       "provider": "gemini"
     }
   ]
